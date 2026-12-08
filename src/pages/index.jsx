@@ -5,7 +5,7 @@ import Link from '@docusaurus/Link';
 const sections = [
  ['01','Résumé','The systems I’ve built, the teams I’ve worked with, and what I can bring to the next role.','/resume/'],
  ['02','How I Think','我怎么看 AI 时代的软件工程：理解业务、建模，以及为失败场景做设计。','/how-i-think/'],
- ['03','Journey','从房产中介和销售转行做软件，后来为什么越做越喜欢。','/journey/'],
+ ['03','Journey','从前端开发到企业全栈和 AI 应用，记下我做软件一路学到的事。','/journey/'],
 ];
 
 export default function Home() {
